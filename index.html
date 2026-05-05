@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noureddine Zouana | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="desktop" id="desktop">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="noise"></div>
+
+    <header class="topbar" aria-label="System status">
+      <div class="bar-group">
+        <span class="brand-mark">NZ</span>
+        <span class="brand-name">Noureddine OS</span>
+        <span class="bar-muted">Full-Stack Developer</span>
+      </div>
+      <div class="bar-group right">
+        <img class="tiny-avatar" src="./profile.png" alt="Noureddine Zouana">
+        <span id="liveTime">00:00</span>
+        <span class="hide-phone">Battery: 100% Coding Mode</span>
+        <span class="hide-tablet">LinkedIn: Noureddine Zouana</span>
+      </div>
+    </header>
+
+    <section class="desktop-card">
+      <div class="profile-frame">
+        <img class="profile-photo" src="./profile.png" alt="Noureddine Zouana">
+      </div>
+      <div>
+        <p class="kicker">Portfolio Desktop</p>
+        <h1>Noureddine Zouana</h1>
+        <p>Full-Stack Developer</p>
+        <div class="mini-stack">
+          <span>Laravel</span>
+          <span>Vue.js</span>
+          <span>Docker</span>
+        </div>
+      </div>
+      <div class="availability">Available for internship / collaboration</div>
+    </section>
+
+    <aside class="mission-card">
+      <span class="window-dot blue"></span>
+      <span class="window-dot cyan"></span>
+      <span class="window-dot violet"></span>
+      <h2>Developer Focus</h2>
+      <p>Clean APIs, dashboards, management systems, database design, and Docker-based development from Morocco.</p>
+    </aside>
+
+    <section class="window" data-window="about" style="left: 360px; top: 92px;">
+      <div class="window-header">
+        <div class="window-controls">
+          <button class="dot close" data-close="about" aria-label="Close About Me"></button>
+          <button class="dot minimize" aria-label="Minimize visual button"></button>
+          <span class="dot maximize"></span>
+        </div>
+        <div class="window-title">noureddine.sh</div>
+        <div class="header-spacer"></div>
+      </div>
+      <div class="window-body">
+        <div class="about-hero">
+          <img class="hero-photo" src="./profile.png" alt="Noureddine Zouana">
+          <div>
+            <p class="kicker">About Me</p>
+            <h2>Noureddine Zouana</h2>
+            <p class="hero-subtitle">Full-Stack Developer, Laravel Specialist, and Docker Enthusiast.</p>
+          </div>
+        </div>
+        <p class="main-copy">I build clean and structured full-stack web applications using Laravel, Vue.js, Docker, and PostgreSQL. I focus on creating real-world systems with clean APIs, strong database design, and simple user experiences.</p>
+        <div class="info-grid">
+          <article class="info-card">
+            <span>Location</span>
+            <strong>Morocco</strong>
+          </article>
+          <article class="info-card">
+            <span>Main Stack</span>
+            <strong>Laravel + Vue.js</strong>
+          </article>
+          <article class="info-card">
+            <span>Workflow</span>
+            <strong>Docker-based development</strong>
+          </article>
+          <article class="info-card">
+            <span>Focus</span>
+            <strong>APIs, dashboards, and management systems</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="window projects-window" data-window="projects" style="left: 250px; top: 84px;">
+      <div class="window-header">
+        <div class="window-controls">
+          <button class="dot close" data-close="projects" aria-label="Close Projects"></button>
+          <button class="dot minimize" aria-label="Minimize visual button"></button>
+          <span class="dot maximize"></span>
+        </div>
+        <div class="window-title">projects.folder</div>
+        <div class="header-spacer"></div>
+      </div>
+      <div class="window-body">
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="app-icon folder-icon">BT</div>
+            <p class="kicker">Artisan Marketplace</p>
+            <h2>BricoTrust</h2>
+            <div class="badges">
+              <span>Laravel API</span>
+              <span>Vue.js</span>
+            </div>
+            <p>BricoTrust is a web platform that connects clients with trusted local artisans. The platform focuses on trust, geolocation, and reputation. Artisans can manage their profiles and portfolio, clients can search by category and location, leave reviews, and report unprofessional behavior, while admins validate artisan profiles and moderate the platform.</p>
+            <h3>Key Features</h3>
+            <ul>
+              <li>Client, Artisan, and Admin roles</li>
+              <li>Artisan profile validation</li>
+              <li>Search by city, district, and service category</li>
+              <li>Reviews and ratings</li>
+              <li>Reports and moderation</li>
+              <li>Leaderboard / ranking system</li>
+            </ul>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/noureddinezn/FileRouge" target="_blank" rel="noopener">GitHub</a>
+              <a class="button" href="https://github.com/noureddinezn/FileRouge" target="_blank" rel="noopener">Preview</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="app-icon book-icon">DS</div>
+            <p class="kicker">Internal Pedagogical Management System</p>
+            <h2>Debriefing System</h2>
+            <div class="badges">
+              <span>Laravel</span>
+              <span>Blade</span>
+            </div>
+            <p>Debriefing System is an internal educational platform designed to help trainers and administration structure, track, and analyze pedagogical briefs, learner progress, skills, and mastery levels across sprints and classes.</p>
+            <h3>Problem</h3>
+            <p>Brief tracking and debriefing were partially manual, which made pedagogical follow-up difficult, progression analysis complex, and evaluation traceability limited.</p>
+            <h3>Goal</h3>
+            <p>Create a structured internal system for managing briefs, competencies, learner levels, and training progress.</p>
+            <h3>Key Features</h3>
+            <ul>
+              <li>Brief management</li>
+              <li>Sprint and class organization</li>
+              <li>Competency tracking</li>
+              <li>Learner progress analysis</li>
+              <li>Mastery level evaluation</li>
+              <li>Administration and trainer support</li>
+            </ul>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/noureddinezn/Gestion_debreifing" target="_blank" rel="noopener">GitHub</a>
+              <a class="button" href="https://github.com/noureddinezn/Gestion_debreifing" target="_blank" rel="noopener">Preview</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="window" data-window="skills" style="left: 420px; top: 116px;">
+      <div class="window-header">
+        <div class="window-controls">
+          <button class="dot close" data-close="skills" aria-label="Close Skills"></button>
+          <button class="dot minimize" aria-label="Minimize visual button"></button>
+          <span class="dot maximize"></span>
+        </div>
+        <div class="window-title">skills.stack</div>
+        <div class="header-spacer"></div>
+      </div>
+      <div class="window-body">
+        <div class="skills-grid">
+          <article class="skill-group">
+            <h2>Backend</h2>
+            <div class="badges skill-badges">
+              <span>Laravel</span><span>PHP</span><span>REST API</span><span>Laravel Sanctum</span><span>MVC Architecture</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h2>Frontend</h2>
+            <div class="badges skill-badges">
+              <span>Vue.js</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Blade</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h2>Database</h2>
+            <div class="badges skill-badges">
+              <span>PostgreSQL</span><span>MySQL</span><span>Database Design</span><span>Migrations</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h2>Tools</h2>
+            <div class="badges skill-badges">
+              <span>Docker</span><span>Postman</span><span>Git</span><span>GitHub</span><span>Jira</span><span>pgAdmin</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="window terminal-window" data-window="terminal" style="left: 330px; top: 108px;">
+      <div class="window-header">
+        <div class="window-controls">
+          <button class="dot close" data-close="terminal" aria-label="Close Terminal"></button>
+          <button class="dot minimize" aria-label="Minimize visual button"></button>
+          <span class="dot maximize"></span>
+        </div>
+        <div class="window-title">terminal</div>
+        <div class="header-spacer"></div>
+      </div>
+      <div class="window-body terminal-body">
+        <div class="terminal-screen" id="terminalScreen" role="application" aria-label="Interactive portfolio terminal">
+          <div class="terminal-output">Booting Noureddine OS...
+Type "help" to see available commands.</div>
+          <div class="terminal-input-row">
+            <span class="terminal-prompt">noureddine@portfolio:~$</span>
+            <input id="terminalInput" class="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command input">
+            <span class="cursor"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="window" data-window="contact" style="left: 440px; top: 112px;">
+      <div class="window-header">
+        <div class="window-controls">
+          <button class="dot close" data-close="contact" aria-label="Close Contact"></button>
+          <button class="dot minimize" aria-label="Minimize visual button"></button>
+          <span class="dot maximize"></span>
+        </div>
+        <div class="window-title">contact.card</div>
+        <div class="header-spacer"></div>
+      </div>
+      <div class="window-body">
+        <div class="about-hero">
+          <img class="hero-photo" src="./profile.png" alt="Noureddine Zouana">
+          <div>
+            <p class="kicker">Contact</p>
+            <h2>Noureddine Zouana</h2>
+            <p class="hero-subtitle">Full-Stack Developer</p>
+          </div>
+        </div>
+        <div class="contact-grid">
+          <article class="info-card">
+            <span>Email</span>
+            <strong>noureddinezouana@gmail.com</strong>
+          </article>
+          <article class="info-card">
+            <span>LinkedIn</span>
+            <strong>Noureddine Zouana</strong>
+          </article>
+          <article class="info-card">
+            <span>BricoTrust</span>
+            <strong>github.com/noureddinezn/FileRouge</strong>
+          </article>
+          <article class="info-card">
+            <span>Debriefing System</span>
+            <strong>github.com/noureddinezn/Gestion_debreifing</strong>
+          </article>
+        </div>
+        <div class="actions contact-actions">
+          <button class="button primary" id="copyEmail">Copy Email</button>
+          <a class="button" href="https://github.com/noureddinezn/FileRouge" target="_blank" rel="noopener">Open GitHub</a>
+          <a class="button" href="https://www.linkedin.com/search/results/all/?keywords=Noureddine%20Zouana" target="_blank" rel="noopener">Open LinkedIn</a>
+        </div>
+        <div class="copy-feedback" id="copyFeedback">Email copied!</div>
+      </div>
+    </section>
+
+    <nav class="dock" aria-label="Portfolio dock">
+      <button class="dock-button" data-open="about" aria-label="Open About Me">
+        <span class="dock-label">About Me</span>
+        <span class="dock-icon">ME</span>
+      </button>
+      <button class="dock-button" data-open="projects" aria-label="Open Projects">
+        <span class="dock-label">Projects</span>
+        <span class="dock-icon">PR</span>
+      </button>
+      <button class="dock-button" data-open="skills" aria-label="Open Skills">
+        <span class="dock-label">Skills</span>
+        <span class="dock-icon">SK</span>
+      </button>
+      <button class="dock-button" data-open="terminal" aria-label="Open Terminal">
+        <span class="dock-label">Terminal</span>
+        <span class="dock-icon">$_</span>
+      </button>
+      <button class="dock-button" data-open="contact" aria-label="Open Contact">
+        <span class="dock-label">Contact</span>
+        <span class="dock-icon">@</span>
+      </button>
+    </nav>
+  </main>
+</body>
+</html>
